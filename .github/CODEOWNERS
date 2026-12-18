@@ -10,3 +10,7 @@
 
 # ==== Ray operator ====
 /ray-operator/controllers/ray/ @kevin85421 @andrewsykim @rueian @MortalHappiness
+
+# ==== History Server ====
+# These maintainers have recent History Server implementation/review history.
+/historyserver/ @win5923 @machichima @rueian
